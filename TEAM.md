@@ -25,9 +25,9 @@ Thêm một mục cho mỗi người trong bảng, kể cả nhóm trưởng. Gh
 
 ### Hà Lê Duy - 2A202603851
 
-- **Công việc đã làm:** Người 2: hoàn thiện mục 4 (nối `A1`/`A2` với can thiệp, luồng AS-IS/TO-BE cho `W1`–`W3`, phân công người–AI theo Mollick), mục 5 (kiểm soát tin cậy 3 thời điểm, bảng bàn giao & đường lui, kiểm thử 3 tình huống), mục 6 (lộ trình 30–60–90 ngày) và mục 7 (Khối A kèm danh sách chỉ số nháp `M1`–`M5` đủ 2 cấp) trong `report/dashboard-v2.md`; rà soát bàn giao của Người 1.
+- **Công việc đã làm:** Người 2: viết mục 4–7 trong `report/dashboard-v2.md` (nối `A1`/`A2` với can thiệp, luồng AS-IS/TO-BE cho `W1`–`W3`, phân công người–AI theo Mollick, kiểm soát 3 thời điểm và bàn giao/đường lui, lộ trình 30–60–90 ngày, Khối A với 5 chỉ số nháp `M1`–`M5`); kiểm tra phần bàn giao của Người 1.
 - **Minh chứng:** `TEAM.md`; `report/dashboard-v2.md` mục 4–7; commit `[N2]`.
-- **Điều đã học:** Can thiệp AI chỉ có giá trị khi bám đúng bước gây nghẽn trong workflow, tách bạch rõ phần AI tạo nháp với thẩm quyền phê duyệt của con người và luôn có đường lui cụ thể cho ca thiếu dữ liệu hoặc AI trả sai nghe hợp lý.
+- **Điều đã học:** Vẽ lại từng bước mới thấy nhân viên ngại dùng Gemini không hẳn vì thiếu kỹ năng, mà do thao tác copy-paste lắt nhắt và thiếu chốt kiểm tra nên không ai dám gửi nháp đi. Khi tách rõ việc AI nháp với việc người duyệt và có sẵn đường lui cho ca lỗi, quy trình mới dùng được thật.
 
 ### [HoVaTenNguoi3-MSSV]
 
